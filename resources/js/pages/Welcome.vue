@@ -5,7 +5,7 @@ import { Head } from '@inertiajs/vue3';
 import { defineComponent, h, ref } from 'vue';
 
 const navigation = [
-    { name: 'Sobre', href: '#' },
+    { name: 'Imbituba Conecta', href: '#' },
     { name: 'Eventos', href: '#' },
     { name: 'Mentoria', href: '#' },
     { name: 'Calendário', href: '#' },
@@ -260,40 +260,41 @@ const mobileMenuOpen = ref(false);
     </Head>
     <div class="bg-gray-900">
         <!-- Header -->
-        <header class="absolute inset-x-0 top-0 z-50">
+        <header class="bg-gray-900">
             <nav class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
-                <div class="flex lg:flex-1">
-                    <a href="#" class="-m-1.5 p-1.5">
-                        <span class="sr-only">Your Company</span>
-                        <img class="h-8 w-auto" src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="" />
-                    </a>
-                </div>
+                <a href="#" class="-m-1.5 p-1.5">
+                    <span class="sr-only">Your Company</span>
+                    <svg width="61" height="55" viewBox="0 0 61 55" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <rect width="61" height="55" fill="url(#pattern0_32_6)"/>
+                        <defs>
+                            <pattern id="pattern0_32_6" patternContentUnits="objectBoundingBox" width="1" height="1">
+                                <use xlink:href="#image0_32_6" transform="matrix(0.00308781 0 0 0.00342466 -0.00176847 0)"/>
+                            </pattern>
+                            <image id="image0_32_6" width="325" height="292" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUUAAAEkCAYAAAC43COiAAAFFmlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIgogICAgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgeG1wOkNyZWF0ZURhdGU9IjIwMjUtMTItMDNUMTk6NDk6MTAtMDMwMCIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMTItMDNUMTk6NTc6NDktMDM6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMTItMDNUMTk6NTc6NDktMDM6MDAiCiAgIHBob3Rvc2hvcDpEYXRlQ3JlYXRlZD0iMjAyNS0xMi0wM1QxOTo0OToxMC0wMzAwIgogICBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIgogICBwaG90b3Nob3A6SUNDUHJvZmlsZT0ic1JHQiBJRUM2MTk2Ni0yLjEiCiAgIGV4aWY6UGl4ZWxYRGltZW5zaW9uPSIzMjUiCiAgIGV4aWY6UGl4ZWxZRGlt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"/>
+                        </defs>
+                    </svg>
+
+                </a>
                 <div class="flex lg:hidden">
-                    <button
-                        type="button"
-                        class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-200"
-                        @click="mobileMenuOpen = true"
-                    >
+                    <button type="button" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-400" @click="mobileMenuOpen = true">
                         <span class="sr-only">Open main menu</span>
                         <Bars3Icon class="size-6" aria-hidden="true" />
                     </button>
                 </div>
                 <div class="hidden lg:flex lg:gap-x-12">
                     <a v-for="item in navigation" :key="item.name" :href="item.href" class="text-sm/6 font-semibold text-white">{{ item.name }}</a>
-                </div>
-                <div class="hidden lg:flex lg:flex-1 lg:justify-end">
                     <a href="#" class="text-sm/6 font-semibold text-white">Log in <span aria-hidden="true">&rarr;</span></a>
                 </div>
             </nav>
             <Dialog class="lg:hidden" @close="mobileMenuOpen = false" :open="mobileMenuOpen">
-                <div class="fixed inset-0 z-50" />
+                <div class="fixed inset-0 z-50"></div>
                 <DialogPanel class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-gray-900 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10">
                     <div class="flex items-center justify-between">
                         <a href="#" class="-m-1.5 p-1.5">
                             <span class="sr-only">Your Company</span>
                             <img class="h-8 w-auto" src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="" />
                         </a>
-                        <button type="button" class="-m-2.5 rounded-md p-2.5 text-gray-200" @click="mobileMenuOpen = false">
+                        <button type="button" class="-m-2.5 rounded-md p-2.5 text-gray-400" @click="mobileMenuOpen = false">
                             <span class="sr-only">Close menu</span>
                             <XMarkIcon class="size-6" aria-hidden="true" />
                         </button>
@@ -301,18 +302,10 @@ const mobileMenuOpen = ref(false);
                     <div class="mt-6 flow-root">
                         <div class="-my-6 divide-y divide-white/10">
                             <div class="space-y-2 py-6">
-                                <a
-                                    v-for="item in navigation"
-                                    :key="item.name"
-                                    :href="item.href"
-                                    class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5"
-                                    >{{ item.name }}</a
-                                >
+                                <a v-for="item in navigation" :key="item.name" :href="item.href" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">{{ item.name }}</a>
                             </div>
                             <div class="py-6">
-                                <a href="#" class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-white hover:bg-white/5"
-                                    >Log in</a
-                                >
+                                <a href="#" class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-white hover:bg-white/5">Log in</a>
                             </div>
                         </div>
                     </div>
@@ -376,17 +369,18 @@ const mobileMenuOpen = ref(false);
                                 <div class="ml-auto w-44 flex-none space-y-8 pt-32 sm:ml-0 sm:pt-80 lg:order-last lg:pt-36 xl:order-none xl:pt-80">
                                     <div class="relative">
                                         <img
-                                            src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&h=528&q=80"
+                                            src="../../css/img/005.webp"
                                             alt=""
                                             class="aspect-[2/3] w-full rounded-xl bg-gray-700/5 object-cover shadow-lg"
                                         />
+
                                         <div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-white/10 ring-inset" />
                                     </div>
                                 </div>
                                 <div class="mr-auto w-44 flex-none space-y-8 sm:mr-0 sm:pt-52 lg:pt-36">
                                     <div class="relative">
                                         <img
-                                            src="https://images.unsplash.com/photo-1485217988980-11786ced9454?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&h=528&q=80"
+                                            src="../../css/img/001.webp"
                                             alt=""
                                             class="aspect-[2/3] w-full rounded-xl bg-gray-700/5 object-cover shadow-lg"
                                         />
@@ -394,7 +388,7 @@ const mobileMenuOpen = ref(false);
                                     </div>
                                     <div class="relative">
                                         <img
-                                            src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&crop=focalpoint&fp-x=.4&w=396&h=528&q=80"
+                                            src="../../css/img/002.webp"
                                             alt=""
                                             class="aspect-[2/3] w-full rounded-xl bg-gray-700/5 object-cover shadow-lg"
                                         />
@@ -404,7 +398,7 @@ const mobileMenuOpen = ref(false);
                                 <div class="w-44 flex-none space-y-8 pt-32 sm:pt-0">
                                     <div class="relative">
                                         <img
-                                            src="https://images.unsplash.com/photo-1670272504528-790c24957dda?ixlib=rb-4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&crop=left&w=400&h=528&q=80"
+                                            src="../../css/img/003.webp"
                                             alt=""
                                             class="aspect-[2/3] w-full rounded-xl bg-gray-700/5 object-cover shadow-lg"
                                         />
@@ -412,7 +406,7 @@ const mobileMenuOpen = ref(false);
                                     </div>
                                     <div class="relative">
                                         <img
-                                            src="https://images.unsplash.com/photo-1670272505284-8faba1c31f7d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&h=528&q=80"
+                                            src="../../css/img/004.webp"
                                             alt=""
                                             class="aspect-[2/3] w-full rounded-xl bg-gray-700/5 object-cover shadow-lg"
                                         />
@@ -457,7 +451,7 @@ const mobileMenuOpen = ref(false);
             <!-- Image section -->
             <div class="mt-32 sm:mt-40 xl:mx-auto xl:max-w-7xl xl:px-8">
                 <img
-                    src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2832&q=80"
+                    src="../../css/img/006.webp"
                     alt=""
                     class="aspect-[5/2] w-full object-cover outline outline-1 -outline-offset-1 outline-white/10 xl:rounded-3xl"
                 />
