@@ -187,7 +187,7 @@
           <rect width="100%" height="100%" stroke-width="0" fill="url(#eventos-geo-1)" />
         </svg>
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
-          <div class="flex flex-row items-center gap-16 max-w-7xl mx-auto">
+          <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-16 max-w-7xl mx-auto">
             <div class="w-full lg:max-w-lg lg:flex-auto flex flex-col justify-center">
               <div
                 class="text-white text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight drop-shadow-lg mb-6">
@@ -203,10 +203,10 @@
                 </svg>
               </div>
             </div>
-            <div class="w-full lg:max-w-xl lg:flex-auto flex justify-end items-center">
-              <a href="/eventos/conecta-talk">
+            <div class="w-full lg:max-w-xl lg:flex-auto flex justify-center lg:justify-end items-center">
+              <a href="/eventos/conecta-talk" class="w-full">
                 <img src="/img/eventos/008.png" alt="Imagem de evento"
-                  class="aspect-[6/5] w-full max-w-2xl rounded-2xl object-cover outline outline-1 -outline-offset-1 outline-white/10 lg:aspect-auto lg:h-[40rem] transition-transform duration-300 hover:scale-105 cursor-pointer" />
+                  class="w-full rounded-2xl object-cover outline outline-1 -outline-offset-1 outline-white/10 lg:h-[40rem] lg:aspect-auto transition-transform duration-300 hover:scale-105 cursor-pointer" />
               </a>
             </div>
           </div>
@@ -250,11 +250,9 @@
                     post.date }}</time>
                 </div>
                 <div class="group relative grow">
-                  <h3 class="mt-3 text-lg/6 font-semibold text-white group-hover:text-gray-300">
-                    <a :href="post.href">
-                      <span class="absolute inset-0"></span>
-                      {{ post.title }}
-                    </a>
+                  <h3 class="mt-3 text-lg/6 font-semibold text-white group-hover:text-gray-300 cursor-pointer" @click="post.id === 1 ? router.visit('/eventos/tech-week') : post.id === 2 ? router.visit('/eventos/startup-garage') : null">
+                    <span class="absolute inset-0"></span>
+                    {{ post.title }}
                   </h3>
                   <p class="mt-5 text-sm/6 text-gray-400">{{ post.description }}</p>
                 </div>
