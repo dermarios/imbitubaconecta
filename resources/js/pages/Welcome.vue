@@ -4,9 +4,10 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline';
 import { Head } from '@inertiajs/vue3';
 import { defineComponent, h, ref } from 'vue';
 
+import { router } from '@inertiajs/vue3';
 const navigation = [
     { name: 'Imbituba Conecta', href: '#' },
-    { name: 'Eventos', href: '#' },
+    { name: 'Eventos', href: '/eventos' },
     { name: 'Mentoria', href: '#' },
     { name: 'Calendário', href: '#' },
 ];
@@ -282,7 +283,12 @@ const mobileMenuOpen = ref(false);
                     </button>
                 </div>
                 <div class="hidden lg:flex lg:gap-x-12">
-                    <a v-for="item in navigation" :key="item.name" :href="item.href" class="text-sm/6 font-semibold text-white">{{ item.name }}</a>
+                    <a v-for="item in navigation" :key="item.name"
+                       :href="item.href"
+                       @click.prevent="item.name === 'Eventos' ? router.visit('/eventos') : null"
+                       class="text-sm/6 font-semibold text-white cursor-pointer">
+                        {{ item.name }}
+                    </a>
                     <a href="#" class="text-sm/6 font-semibold text-white">Log in <span aria-hidden="true">&rarr;</span></a>
                 </div>
             </nav>
@@ -302,7 +308,12 @@ const mobileMenuOpen = ref(false);
                     <div class="mt-6 flow-root">
                         <div class="-my-6 divide-y divide-white/10">
                             <div class="space-y-2 py-6">
-                                <a v-for="item in navigation" :key="item.name" :href="item.href" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">{{ item.name }}</a>
+                                <a v-for="item in navigation" :key="item.name"
+                                   :href="item.href"
+                                   @click.prevent="item.name === 'Eventos' ? router.visit('/eventos') : null"
+                                   class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5 cursor-pointer">
+                                    {{ item.name }}
+                                </a>
                             </div>
                             <div class="py-6">
                                 <a href="#" class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-white hover:bg-white/5">Log in</a>
