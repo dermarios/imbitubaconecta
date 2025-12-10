@@ -1,3 +1,19 @@
+<script setup lang="ts">
+import { Dialog, DialogPanel } from '@headlessui/vue';
+import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline';
+import { Head } from '@inertiajs/vue3';
+import { ref } from 'vue';
+import { router } from '@inertiajs/vue3';
+
+const navigation = [
+    { name: 'Imbituba Conecta', href: '/' },
+    { name: 'Eventos', href: '/eventos' },
+    { name: 'Mentoria' },
+    { name: 'Calendário' }
+];
+const mobileMenuOpen = ref(false);
+</script>
+
 <template>
 
     <Head title="Conecta Talk" />
@@ -231,18 +247,3 @@
     </div>
 </template>
 
-<script setup lang="ts">
-import { Dialog, DialogPanel } from '@headlessui/vue';
-import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline';
-import { Head } from '@inertiajs/vue3';
-import { ref } from 'vue';
-import { router } from '@inertiajs/vue3';
-
-const navigation = [
-    { name: 'Imbituba Conecta', href: '/' },
-    { name: 'Eventos', href: '/eventos' },
-    { name: 'Mentoria' },
-    { name: 'Calendário' }
-];
-const mobileMenuOpen = ref(false);
-</script>
