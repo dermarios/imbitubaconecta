@@ -121,44 +121,40 @@ const team = [
             'https://images.unsplash.com/photo-1505840717430-882ce147ef2d?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
     },
     {
-<<<<<<< Updated upstream
-        name: 'Alicia Bell',
-        role: 'Junior Copywriter',
-        imageUrl:
-            'https://images.unsplash.com/photo-1509783236416-c9ad59bae472?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
-    },
-=======
         name: 'Marlei Goldmeyer',
         role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/marlei.webp', import.meta.url).href,    },
-
+        imageUrl: new URL('../../css/img/GrupoGestao/marlei.webp', import.meta.url).href,
+    },
     {
         name: 'Paulo Sergio Martins',
         role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/sergio.webp', import.meta.url).href,    },
-
+        imageUrl: new URL('../../css/img/GrupoGestao/sergio.webp', import.meta.url).href,
+    },
     {
         name: 'Wanessa Pacheco',
         role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/vanessa.webp', import.meta.url).href,    },
+        imageUrl: new URL('../../css/img/GrupoGestao/vanessa.webp', import.meta.url).href,
+    },
     {
         name: 'Rodrigo Reis',
         role: 'Gestão',
-        imageUrl: '',    },
+        imageUrl: '',
+    },
     {
         name: 'Alex Torquato',
         role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/alex.webp', import.meta.url).href,    },
+        imageUrl: new URL('../../css/img/GrupoGestao/alex.webp', import.meta.url).href,
+    },
     {
         name: 'Jackson José Loro',
         role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/jackson.webp', import.meta.url).href,    },
+        imageUrl: new URL('../../css/img/GrupoGestao/jackson.webp', import.meta.url).href,
+    },
     {
         name: 'Amanda Matos',
         role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/amanda.webp', import.meta.url).href,    },
-
->>>>>>> Stashed changes
+        imageUrl: new URL('../../css/img/GrupoGestao/amanda.webp', import.meta.url).href,
+    },
 ];
 const blogPosts = [
     {
@@ -449,30 +445,6 @@ const mobileMenuOpen = ref(false);
             <!-- Content section -->
             <div class="mx-auto -mt-12 max-w-7xl px-6 sm:mt-0 lg:px-8 xl:-mt-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
-<<<<<<< Updated upstream
-                    <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Our mission</h2>
-                    <div class="mt-6 flex flex-col gap-x-8 gap-y-20 lg:flex-row">
-                        <div class="lg:w-full lg:max-w-2xl lg:flex-auto">
-                            <p class="text-xl/8 text-gray-300">
-                                Aliquet nec orci mattis amet quisque ullamcorper neque, nibh sem. At arcu, sit dui mi, nibh dui, diam eget aliquam.
-                                Quisque id at vitae feugiat egestas ac. Diam nulla orci at in viverra scelerisque eget. Eleifend egestas fringilla
-                                sapien.
-                            </p>
-                            <p class="mt-10 max-w-xl text-base/7 text-gray-400">
-                                Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed
-                                turpis id. Id dolor praesent donec est. Odio penatibus risus viverra tellus varius sit neque erat velit. Faucibus
-                                commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id.
-                            </p>
-                        </div>
-                        <div class="lg:flex lg:flex-auto lg:justify-center">
-                            <dl class="w-64 space-y-8 xl:w-80">
-                                <div v-for="stat in stats" :key="stat.label" class="flex flex-col-reverse gap-y-4">
-                                    <dt class="text-base/7 text-gray-400">{{ stat.label }}</dt>
-                                    <dd class="text-5xl font-semibold tracking-tight text-white">{{ stat.value }}</dd>
-                                </div>
-                            </dl>
-                        </div>
-=======
                     <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Missão</h2>
                     <div class="mt-6">
                         <p class="text-xl/8 text-gray-300">
@@ -493,7 +465,6 @@ const mobileMenuOpen = ref(false);
                                 <dt class="text-sm/6 text-gray-400">{{ stat.label }}</dt>
                             </div>
                         </dl>
->>>>>>> Stashed changes
                     </div>
                 </div>
             </div>
