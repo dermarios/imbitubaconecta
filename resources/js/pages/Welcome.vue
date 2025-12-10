@@ -78,9 +78,14 @@ const team = [
     },
     {
         name: 'Luis Eduardo Vieira',
-        role: 'Gestão ',
+        role: 'Gestão - Exxas',
         imageUrl: new URL('../../css/img/GrupoGestao/luis.webp', import.meta.url).href,    },
     {
+        name: 'Giovani Bernardo',
+        role: 'Gestão - Exxas',
+        imageUrl: new URL('../../css/img/GrupoGestao/giovani-ber.webp', import.meta.url).href,    },
+    {
+
         name: 'Bella Torquatto',
         role: 'Gestão',
         imageUrl: new URL('../../css/img/GrupoGestao/bella.webp', import.meta.url).href,    },
@@ -137,10 +142,7 @@ const team = [
         name: 'Amanda Matos',
         role: 'Gestão',
         imageUrl: new URL('../../css/img/GrupoGestao/amanda.webp', import.meta.url).href,    },
-    {
-        name: 'Giovani Bernardo',
-        role: 'Gestão',
-        imageUrl: new URL('../../css/img/GrupoGestao/giovani-ber.webp', import.meta.url).href,    },
+
 ];
 const blogPosts = [
     {
