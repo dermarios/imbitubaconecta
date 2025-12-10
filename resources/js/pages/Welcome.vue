@@ -12,9 +12,14 @@ const navigation = [
     { name: 'Calendário', href: '#' },
 ];
 const stats = [
-    { label: 'Transactions every 24 hours', value: '44 million' },
-    { label: 'Assets under holding', value: '$119 trillion' },
-    { label: 'New users annually', value: '46,000' },
+    { label: 'Impactados na Academia de Inovação 33,3% começous a empreender e 88,9% possuem desejo de empreender', value: 'Mais de 100 Alunos ' },
+    { label: 'Academia de Inovação', value: '16 Modelos de Negócios Gerados' },
+    { label: 'Academia de Inovação', value: '20 Parceiros do Comércio e Instituições Locais Engajadas' },
+    { label: 'Academia de Inovação', value: 'Bolsas de estudos e +R$1000 em premiações' },
+    { label: 'Startup Weekend Imbituba', value: '52 participantes inscritos' },
+    { label: 'Startup Weekend Imbituba', value: '+30 Patrocinadores e Apoiadores' },
+    { label: 'Startup Weekend Imbituba', value: '+30 mil pessoas alcançadas nas redes sociais' },
+    { label: 'Startup Weekend Imbituba', value: 'Case de Startup X1 Valendo' },
 ];
 const values = [
     {
@@ -116,58 +121,69 @@ const team = [
             'https://images.unsplash.com/photo-1505840717430-882ce147ef2d?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
     },
     {
+<<<<<<< Updated upstream
         name: 'Alicia Bell',
         role: 'Junior Copywriter',
         imageUrl:
             'https://images.unsplash.com/photo-1509783236416-c9ad59bae472?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
     },
+=======
+        name: 'Marlei Goldmeyer',
+        role: 'Gestão',
+        imageUrl: new URL('../../css/img/GrupoGestao/marlei.webp', import.meta.url).href,    },
+
+    {
+        name: 'Paulo Sergio Martins',
+        role: 'Gestão',
+        imageUrl: new URL('../../css/img/GrupoGestao/sergio.webp', import.meta.url).href,    },
+
+    {
+        name: 'Wanessa Pacheco',
+        role: 'Gestão',
+        imageUrl: new URL('../../css/img/GrupoGestao/vanessa.webp', import.meta.url).href,    },
+    {
+        name: 'Rodrigo Reis',
+        role: 'Gestão',
+        imageUrl: '',    },
+    {
+        name: 'Alex Torquato',
+        role: 'Gestão',
+        imageUrl: new URL('../../css/img/GrupoGestao/alex.webp', import.meta.url).href,    },
+    {
+        name: 'Jackson José Loro',
+        role: 'Gestão',
+        imageUrl: new URL('../../css/img/GrupoGestao/jackson.webp', import.meta.url).href,    },
+    {
+        name: 'Amanda Matos',
+        role: 'Gestão',
+        imageUrl: new URL('../../css/img/GrupoGestao/amanda.webp', import.meta.url).href,    },
+
+>>>>>>> Stashed changes
 ];
 const blogPosts = [
     {
         id: 1,
-        title: 'Vel expedita assumenda placeat aut nisi optio voluptates quas',
+        title: 'O último evento oficial do Ecossistema de Inovação de Imbituba para quem quer ampliar repertório sobre inovação e fazer muito networking!',
         href: '#',
-        description:
-            'Illo sint voluptas. Error voluptates culpa eligendi. Hic vel totam vitae illo. Non aliquid explicabo necessitatibus unde. Sed exercitationem placeat consectetur nulla deserunt vel. Iusto corrupti dicta.',
-        imageUrl:
-            'https://images.unsplash.com/photo-1496128858413-b36217c2ce36?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3603&q=80',
-        date: 'Mar 16, 2020',
-        datetime: '2020-03-16',
-        author: {
-            name: 'Michael Foster',
-            imageUrl:
-                'https://images.unsplash.com/photo-1519244703995-f4e0f30006d5?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
-        },
+        imageUrl: new URL('../../css/img/Eventos/008.png', import.meta.url).href,
+        date: '07 de Dezembro, 2025',
+        datetime: '2025-12-07',
     },
     {
         id: 2,
-        title: 'Libero quisquam voluptatibus nam iusto qui dolor',
+        title: 'Se você é apaixonado por inovação e quer transformar uma ideia em um negócio real, o Startup Weekend Imbituba é para você!',
         href: '#',
-        description: 'Optio cum necessitatibus dolor voluptatum provident commodi et. Qui aperiam fugiat nemo cumque.',
-        imageUrl:
-            'https://images.unsplash.com/photo-1547586696-ea22b4d4235d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3270&q=80',
-        date: 'Mar 10, 2020',
-        datetime: '2020-03-10',
-        author: {
-            name: 'Lindsay Walton',
-            imageUrl:
-                'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
-        },
+        imageUrl: new URL('../../css/img/Eventos/009.png', import.meta.url).href,
+        date: '01, 02 e 03 de Agosto, 2025',
+        datetime: '2025-08-01',
     },
     {
         id: 3,
-        title: 'Asperiores mollitia et dolor autem modi sit eius quisquam',
+        title: 'Um programa de educação empreendedora do Sebrae em parceria com a Uniasselvi, feito para você que quer transformar conhecimento em ação e dar o primeiro passo no universo das startups.',
         href: '#',
-        description: 'Cupiditate maiores ullam eveniet adipisci in doloribus nulla minus. Voluptas iusto libero adipisci rem et corporis.',
-        imageUrl:
-            'https://images.unsplash.com/photo-1492724441997-5dc865305da7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3270&q=80',
-        date: 'Feb 12, 2020',
-        datetime: '2020-02-12',
-        author: {
-            name: 'Tom Cook',
-            imageUrl:
-                'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
-        },
+        imageUrl: new URL('../../css/img/Eventos/007.webp', import.meta.url).href,
+        date: '23 de Setembro, 2025',
+        datetime: '2025-09-23',
     },
 ];
 const footerNavigation = {
@@ -182,7 +198,7 @@ const footerNavigation = {
     social: [
         {
             name: 'Facebook',
-            href: '#',
+            href: 'https://www.facebook.com/p/Imbituba-Conecta-61559737137600/',
             icon: defineComponent({
                 render: () =>
                     h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
@@ -196,7 +212,7 @@ const footerNavigation = {
         },
         {
             name: 'Instagram',
-            href: '#',
+            href: 'https://www.instagram.com/imbitubaconecta/',
             icon: defineComponent({
                 render: () =>
                     h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
@@ -208,46 +224,46 @@ const footerNavigation = {
                     ]),
             }),
         },
-        {
-            name: 'X',
-            href: '#',
-            icon: defineComponent({
-                render: () =>
-                    h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
-                        h('path', {
-                            d: 'M13.6823 10.6218L20.2391 3H18.6854L12.9921 9.61788L8.44486 3H3.2002L10.0765 13.0074L3.2002 21H4.75404L10.7663 14.0113L15.5685 21H20.8131L13.6819 10.6218H13.6823ZM11.5541 13.0956L10.8574 12.0991L5.31391 4.16971H7.70053L12.1742 10.5689L12.8709 11.5655L18.6861 19.8835H16.2995L11.5541 13.096V13.0956Z',
-                        }),
-                    ]),
-            }),
-        },
-        {
-            name: 'GitHub',
-            href: '#',
-            icon: defineComponent({
-                render: () =>
-                    h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
-                        h('path', {
-                            'fill-rule': 'evenodd',
-                            d: 'M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z',
-                            'clip-rule': 'evenodd',
-                        }),
-                    ]),
-            }),
-        },
-        {
-            name: 'YouTube',
-            href: '#',
-            icon: defineComponent({
-                render: () =>
-                    h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
-                        h('path', {
-                            'fill-rule': 'evenodd',
-                            d: 'M19.812 5.418c.861.23 1.538.907 1.768 1.768C21.998 8.746 22 12 22 12s0 3.255-.418 4.814a2.504 2.504 0 0 1-1.768 1.768c-1.56.419-7.814.419-7.814.419s-6.255 0-7.814-.419a2.505 2.505 0 0 1-1.768-1.768C2 15.255 2 12 2 12s0-3.255.417-4.814a2.507 2.507 0 0 1 1.768-1.768C5.744 5 11.998 5 11.998 5s6.255 0 7.814.418ZM15.194 12 10 15V9l5.194 3Z',
-                            'clip-rule': 'evenodd',
-                        }),
-                    ]),
-            }),
-        },
+        // {
+        //     name: 'X',
+        //     href: '#',
+        //     icon: defineComponent({
+        //         render: () =>
+        //             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
+        //                 h('path', {
+        //                     d: 'M13.6823 10.6218L20.2391 3H18.6854L12.9921 9.61788L8.44486 3H3.2002L10.0765 13.0074L3.2002 21H4.75404L10.7663 14.0113L15.5685 21H20.8131L13.6819 10.6218H13.6823ZM11.5541 13.0956L10.8574 12.0991L5.31391 4.16971H7.70053L12.1742 10.5689L12.8709 11.5655L18.6861 19.8835H16.2995L11.5541 13.096V13.0956Z',
+        //                 }),
+        //             ]),
+        //     }),
+        // },
+        // {
+        //     name: 'GitHub',
+        //     href: '#',
+        //     icon: defineComponent({
+        //         render: () =>
+        //             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
+        //                 h('path', {
+        //                     'fill-rule': 'evenodd',
+        //                     d: 'M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z',
+        //                     'clip-rule': 'evenodd',
+        //                 }),
+        //             ]),
+        //     }),
+        // },
+        // {
+        //     name: 'YouTube',
+        //     href: '#',
+        //     icon: defineComponent({
+        //         render: () =>
+        //             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24' }, [
+        //                 h('path', {
+        //                     'fill-rule': 'evenodd',
+        //                     d: 'M19.812 5.418c.861.23 1.538.907 1.768 1.768C21.998 8.746 22 12 22 12s0 3.255-.418 4.814a2.504 2.504 0 0 1-1.768 1.768c-1.56.419-7.814.419-7.814.419s-6.255 0-7.814-.419a2.505 2.505 0 0 1-1.768-1.768C2 15.255 2 12 2 12s0-3.255.417-4.814a2.507 2.507 0 0 1 1.768-1.768C5.744 5 11.998 5 11.998 5s6.255 0 7.814.418ZM15.194 12 10 15V9l5.194 3Z',
+        //                     'clip-rule': 'evenodd',
+        //                 }),
+        //             ]),
+        //     }),
+        // },
     ],
 };
 
@@ -433,6 +449,7 @@ const mobileMenuOpen = ref(false);
             <!-- Content section -->
             <div class="mx-auto -mt-12 max-w-7xl px-6 sm:mt-0 lg:px-8 xl:-mt-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
+<<<<<<< Updated upstream
                     <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Our mission</h2>
                     <div class="mt-6 flex flex-col gap-x-8 gap-y-20 lg:flex-row">
                         <div class="lg:w-full lg:max-w-2xl lg:flex-auto">
@@ -455,6 +472,28 @@ const mobileMenuOpen = ref(false);
                                 </div>
                             </dl>
                         </div>
+=======
+                    <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Missão</h2>
+                    <div class="mt-6">
+                        <p class="text-xl/8 text-gray-300">
+                            Desenvolver o ecossistema de inovação, conectar pessoas, empresas e organizações que acreditam na inovação e em gerar
+                            integração entre os setores.
+                        </p>
+                        <p class="mt-10 max-w-4xl text-base/7 text-gray-400">
+                            Temos a visão de se tornar um ecossistema reconhecido por soluções transformadoras, impacto sustentável e
+                            colaboração.Fomentar a criação de novos negócios inovadores no município
+                        </p>
+                        <br>
+                        <br>
+                        <br>
+                        <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Algumas das nossas ações</h2>
+                        <dl class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-12 gap-y-12 sm:grid-cols-2 lg:mx-0 lg:max-w-none">
+                            <div v-for="stat in stats" :key="stat.label" class="flex flex-col gap-y-3">
+                                <dd class="text-3xl font-semibold tracking-tight text-white sm:text-4xl">{{ stat.value }}</dd>
+                                <dt class="text-sm/6 text-gray-400">{{ stat.label }}</dt>
+                            </div>
+                        </dl>
+>>>>>>> Stashed changes
                     </div>
                 </div>
             </div>
@@ -471,9 +510,9 @@ const mobileMenuOpen = ref(false);
             <!-- Feature section -->
             <div class="mx-auto mt-32 max-w-7xl px-6 sm:mt-40 lg:px-8">
                 <div class="mx-auto max-w-2xl lg:mx-0">
-                    <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Our values</h2>
+                    <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Junte-se a nós</h2>
                     <p class="mt-6 text-lg/8 text-gray-300">
-                        Lorem ipsum dolor sit amet consect adipisicing elit. Possimus magnam voluptatum cupiditate veritatis in accusamus quisquam.
+                        Seja protagonista na construção de um futuro inovador para Imbituba. Conecte-se, colabore e transforme ideias em realidade junto com a gente.
                     </p>
                 </div>
                 <dl class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 text-base/7 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3">
@@ -562,8 +601,8 @@ const mobileMenuOpen = ref(false);
                 <div class="mx-auto max-w-2xl lg:mx-0">
                     <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Our team</h2>
                     <p class="mt-6 text-lg/8 text-gray-400">
-                        We’re a dynamic group of individuals who are passionate about what we do and dedicated to delivering the best results for our
-                        clients.
+                        Um grupo de voluntários, formado por líderes, empresários e investidores de diferentes setores, unidos pela paixão em fomentar a inovação e o
+                        empreendedorismo em nossa cidade. Trabalhamos para conectar pessoas, apoiar novas ideias e fortalecer o ambiente de negócios local.
                     </p>
                 </div>
                 <ul
@@ -572,10 +611,16 @@ const mobileMenuOpen = ref(false);
                 >
                     <li v-for="person in team" :key="person.name">
                         <img
+                            v-if="person.imageUrl"
                             class="mx-auto size-24 rounded-full outline outline-1 -outline-offset-1 outline-white/10"
                             :src="person.imageUrl"
                             alt=""
                         />
+                        <span v-else class="mx-auto inline-block size-24 overflow-hidden rounded-full bg-gray-800 outline outline-1 -outline-offset-1 outline-white/10">
+                            <svg class="size-full text-gray-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                        </span>
                         <h3 class="mt-6 text-base/7 font-semibold tracking-tight text-white">{{ person.name }}</h3>
                         <p class="text-sm/6 text-gray-400">{{ person.role }}</p>
                     </li>
@@ -585,18 +630,24 @@ const mobileMenuOpen = ref(false);
             <!-- Blog section -->
             <div class="mx-auto mt-32 max-w-7xl px-6 sm:mt-40 lg:px-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-none">
-                    <h2 class="text-4xl font-semibold tracking-tight text-balance text-white sm:text-5xl">From the blog</h2>
-                    <p class="mt-2 text-lg/8 text-gray-400">Learn how to grow your business with our expert advice.</p>
+                    <h2 
+                        @click="router.visit('/eventos')" 
+                        class="cursor-pointer text-4xl font-semibold tracking-tight text-balance text-white transition-colors duration-300 hover:text-gray-300 sm:text-5xl"
+                    >
+                        Eventos
+                    </h2>
+                    <p class="mt-2 text-lg/8 text-gray-400">Acompanhe a agenda de encontros, workshops e iniciativas que impulsionam o nosso ecossistema.</p>
                 </div>
                 <div class="mx-auto mt-16 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 sm:mt-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">
                     <article
                         v-for="post in blogPosts"
                         :key="post.id"
-                        class="relative isolate flex flex-col justify-end overflow-hidden rounded-2xl bg-gray-800 px-8 pt-80 pb-8 sm:pt-48 lg:pt-80"
+                        @click="router.visit(post.id === 1 ? '/eventos/conecta-talk' : post.id === 2 ? '/eventos/tech-week' : '/eventos/startup-garage')"
+                        class="group relative isolate flex cursor-pointer flex-col justify-end overflow-hidden rounded-2xl bg-gray-800 px-8 pt-80 pb-8 transition-all duration-300 hover:scale-105 hover:bg-gray-700 sm:pt-48 lg:pt-80"
                     >
                         <img :src="post.imageUrl" alt="" class="absolute inset-0 -z-10 size-full object-cover" />
-                        <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/40" />
-                        <div class="absolute inset-0 -z-10 rounded-2xl ring-1 ring-white/10 ring-inset" />
+                        <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/40 transition-all duration-300 group-hover:from-black/70 group-hover:via-black/30" />
+                        <div class="absolute inset-0 -z-10 rounded-2xl ring-1 ring-white/10 ring-inset transition-all duration-300 group-hover:ring-white/20" />
 
                         <div class="flex flex-wrap items-center gap-y-1 overflow-hidden text-sm/6 text-gray-300">
                             <time :datetime="post.datetime" class="mr-8">{{ post.date }}</time>
@@ -604,10 +655,6 @@ const mobileMenuOpen = ref(false);
                                 <svg viewBox="0 0 2 2" class="-ml-0.5 size-0.5 flex-none fill-gray-300/50">
                                     <circle cx="1" cy="1" r="1" />
                                 </svg>
-                                <div class="flex gap-x-2.5">
-                                    <img :src="post.author.imageUrl" alt="" class="size-6 flex-none rounded-full bg-gray-800/10" />
-                                    {{ post.author.name }}
-                                </div>
                             </div>
                         </div>
                         <h3 class="mt-3 text-lg/6 font-semibold text-white">
@@ -635,7 +682,7 @@ const mobileMenuOpen = ref(false);
                         <component :is="item.icon" class="size-6" aria-hidden="true" />
                     </a>
                 </div>
-                <p class="mt-10 text-center text-sm/6 text-gray-400">&copy; 2024 Your Company, Inc. All rights reserved.</p>
+                <p class="mt-10 text-center text-sm/6 text-gray-400">&copy; 2025 Imbituba Conecta, Inc. All rights reserved.</p>
             </div>
         </footer>
     </div>

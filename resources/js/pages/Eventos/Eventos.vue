@@ -1,3 +1,41 @@
+<script setup lang="ts">
+import { Dialog, DialogPanel } from '@headlessui/vue';
+import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline';
+import { Head } from '@inertiajs/vue3';
+import { ref } from 'vue';
+import { router } from '@inertiajs/vue3';
+
+const navigation = [
+  { name: 'Imbituba Conecta', href: '/' },
+  { name: 'Eventos', href: '/eventos' },
+  { name: 'Mentoria' },
+  { name: 'Calendário' }
+];
+const mobileMenuOpen = ref(false);
+
+const posts = [
+  {
+    id: 1,
+    title: 'Techstars Startup Weekend Imbituba',
+    href: '#',
+    description:
+      'O Techstars Startup Weekend é um evento global onde empreendedores, desenvolvedores, designers e entusiastas se reúnem para transformar ideias em negócios inovadores.',
+    imageUrl: '/img/eventos/009.png',
+    date: '01, 02 e 03 de Agosto de 2025',
+    datetime: '2025-08-01',
+  },
+  {
+    id: 2,
+    title: 'Startup Garage',
+    href: '#',
+    description: 'Um programa de educação empreendedora do Sebrae em parceria com a Uniasselvi, feito para você que quer transformar conhecimento em ação e dar o primeiro passo no universo das startups.',
+    imageUrl: '/img/eventos/007.webp',
+    date: '23 de Setembro de 2025',
+    datetime: '2025-09-23',
+  },
+];
+</script>
+
 <template>
 
   <Head title="Eventos">
@@ -162,7 +200,7 @@
               <div class="relative w-full lg:max-w-xl lg:shrink-0 xl:max-w-2xl">
                 <h1 class="text-5xl font-semibold tracking-tight text-pretty text-white sm:text-7xl">Eventos</h1>
                 <p class="mt-8 text-lg font-medium text-pretty text-gray-400 sm:max-w-md sm:text-xl/8 lg:max-w-none">
-                  Bem-vindo à página de eventos!
+                  Acompanhe a agenda de encontros, workshops e iniciativas que impulsionam o nosso ecossistema.
                 </p>
               </div>
             </div>
@@ -268,40 +306,3 @@
   </div>
 </template>
 
-<script setup lang="ts">
-import { Dialog, DialogPanel } from '@headlessui/vue';
-import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline';
-import { Head } from '@inertiajs/vue3';
-import { ref } from 'vue';
-import { router } from '@inertiajs/vue3';
-
-const navigation = [
-  { name: 'Imbituba Conecta', href: '/' },
-  { name: 'Eventos', href: '/eventos' },
-  { name: 'Mentoria' },
-  { name: 'Calendário' }
-];
-const mobileMenuOpen = ref(false);
-
-const posts = [
-  {
-    id: 1,
-    title: 'Techstars Startup Weekend Imbituba',
-    href: '#',
-    description:
-      'O Techstars Startup Weekend é um evento global onde empreendedores, desenvolvedores, designers e entusiastas se reúnem para transformar ideias em negócios inovadores.',
-    imageUrl: '/img/eventos/009.png',
-    date: '01, 02 e 03 de Agosto de 2025',
-    datetime: '2025-08-01',
-  },
-  {
-    id: 2,
-    title: 'Startup Garage',
-    href: '#',
-    description: 'Um programa de educação empreendedora do Sebrae em parceria com a Uniasselvi, feito para você que quer transformar conhecimento em ação e dar o primeiro passo no universo das startups.',
-    imageUrl: '/img/eventos/007.webp',
-    date: '23 de Setembro de 2025',
-    datetime: '2025-09-23',
-  },
-];
-</script>
